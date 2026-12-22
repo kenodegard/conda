@@ -942,6 +942,7 @@ class CreatePythonEntryPointAction(CreateInPrefixPathAction):
                 win_path_ok(python_short_path),
             )
 
+        mkdir_p(dirname(self.target_full_path))
         create_python_entry_point(
             self.target_full_path, python_full_path, self.module, self.func
         )
